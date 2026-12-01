@@ -1,5 +1,5 @@
 <?php
-
+namespace Model;
 class Cita
 {
     private $numero;

@@ -1,6 +1,8 @@
 <?php
 
-
+namespace Controller;
+use Model\Cita;
+use View\VistaCita;
 class ControllerCita{
     private $vista;
 

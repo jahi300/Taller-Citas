@@ -1,4 +1,7 @@
 <?php
+namespace View;
+use Model\Cita;
+
 class VistaCita{
 
 

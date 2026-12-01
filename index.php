@@ -1,10 +1,11 @@
 <?php
 
-require_once __DIR__ . '/src/Model/Cita.php';
-require_once __DIR__ . '/src/View/VistaCita.php';
-require_once __DIR__ . '/src/controller/ControllerCita.php';
+use View\VistaCita;
+use Controller\ControllerCita;
 
-$vista=new vistaCita();
+require_once __DIR__ . '/vendor/autoload.php';
+
+$vista = new VistaCita();
 $controller=new ControllerCita($vista);
 $controller->creacionCitas();
 
